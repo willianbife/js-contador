@@ -41,3 +41,4 @@ if (args.length === 0) {
   console.log(`Total calculado: ${total}`);
 }
 resumo(args);
+console.log("Obrigado por usar o js-contador!");
