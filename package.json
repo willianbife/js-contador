@@ -1,0 +1,10 @@
+{
+  "name": "js-contador",
+  "version": "1.0.0",
+  "description": "Projeto de prática: Git + JS + GitHub",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "MIT"
+}
